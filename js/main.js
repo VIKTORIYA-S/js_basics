@@ -1,4 +1,4 @@
-'us strict';
+'use strict';
 
 let userName = prompt("Мене звуть Вікторія. Як ваше ім'я?");
 let userAge = prompt(`${userName}, Введіть Ваш рік народження`);
